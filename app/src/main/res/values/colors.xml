@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_background">#F2F5F8</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="main_heading">#263238</color>
+    <color name="sub_heading">#455A64</color>
+    <color name="sub_heading_gr">#666666</color>
+    <color name="label_text">#78909C</color>
+    <color name="rate_text">#00695C</color>
+    <color name="button_background">#37474F</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="strength_weak">#E57373</color>
+    <color name="strength_medium">#FFB74D</color>
+    <color name="strength_strong">#64B5F6</color>
+    <color name="strength_excellent">#81C784</color>
+    <color name="menu_text">#37474F</color>
+    <color name="menu_icon">#37474F</color>
+    <color name="menu_bubble">#CFD8DC</color>
+    <color name="conversion_display_background">#B2CCD5D9</color>
+    <color name="grey">#333</color>
+
+</resources>

@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.CWCurrencyExchange" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/button_background</item>
+        <item name="colorOnPrimary">@color/button_text</item>
+
+        <item name="colorSecondary">@color/sub_heading</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="colorSecondaryContainer">@color/menu_bubble</item>
+        <item name="colorOnSecondaryContainer">@color/button_background</item>
+
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+    <style name="Theme.CWCurrencyExchange" parent="Base.Theme.CWCurrencyExchange" />
+</resources>
